@@ -1,0 +1,11 @@
+{
+  "network": "192.0.2.0/24", "mode": "Host-only", "domain": "soc.test",
+  "nodes": {
+    "source": ["Kali Linux", "192.0.2.10"],
+    "ssh01": ["Ubuntu Server 22.04", "192.0.2.20"],
+    "dc01": ["Windows Server / KDC", "192.0.2.30"],
+    "ws01": ["Windows + Sysmon", "192.0.2.40"],
+    "soc01": ["Ubuntu / Wazuh", "192.0.2.50"]
+  },
+  "services": {"svc-web":"HTTP/web.soc.test", "svc-sql":"MSSQLSvc/db.soc.test", "svc-files":"CIFS/fs.soc.test"}
+}

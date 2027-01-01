@@ -1,0 +1,7 @@
+{"utc":"2026-11-29T08:09:00Z","host":"dc01","eid":4769,"account":"ops","ip":"192.0.2.40","service":"svc-web","etype":"0x12","status":"0x0"}
+{"utc":"2026-11-29T08:10:00Z","host":"dc01","eid":4769,"account":"demo","ip":"192.0.2.40","service":"svc-web","etype":"0x12","status":"0x0"}
+{"utc":"2026-11-29T08:10:12Z","host":"dc01","eid":4769,"account":"demo","ip":"192.0.2.40","service":"svc-sql","etype":"0x12","status":"0x0"}
+{"utc":"2026-11-29T08:10:24Z","host":"dc01","eid":4769,"account":"demo","ip":"192.0.2.40","service":"svc-files","etype":"0x17","status":"0x0"}
+{"utc":"2026-11-29T08:14:00Z","host":"ws01","eid":10,"process":"inventory.exe","target":"editor.exe","guid":"demo-007"}
+{"utc":"2026-11-29T08:15:00Z","host":"ws01","eid":1,"process":"lab-reader.exe","guid":"demo-008"}
+{"utc":"2026-11-29T08:15:02Z","host":"ws01","eid":10,"process":"lab-reader.exe","target":"lsass.exe","guid":"demo-008"}

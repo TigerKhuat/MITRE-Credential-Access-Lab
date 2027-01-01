@@ -1,0 +1,13 @@
+name: mitre-credential-access-lab
+services:
+  manager:
+    image: wazuh/wazuh-manager:4.14.2
+    platform: linux/amd64
+    network_mode: none
+    entrypoint: ["/bin/bash", "/lab/run.sh"]
+    volumes:
+      - ./rules/soc.xml:/lab/soc.xml:ro
+      - ./infra/run.sh:/lab/run.sh:ro
+      - ./output/events.ndjson:/lab/events.ndjson:ro
+    mem_limit: 1536m
+    cpus: 2

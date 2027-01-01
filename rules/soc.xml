@@ -1,0 +1,45 @@
+<group name="soc_replay,">
+  <rule id="110500" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="sample">^soc-v1$</field>
+    <description>Synthetic lab input</description>
+  </rule>
+  <rule id="110501" level="7">
+    <if_sid>110500</if_sid>
+    <field name="lab_action" type="pcre2">^failed$</field>
+    <field name="failures60" type="pcre2">^5$</field>
+    <description>[LAB] SSH failure threshold reached</description>
+    <mitre><id>T1110</id></mitre>
+  </rule>
+  <rule id="110502" level="9">
+    <if_sid>110500</if_sid>
+    <field name="lab_action" type="pcre2">^accepted$</field>
+    <field name="failures60" type="pcre2">^(?:[5-9]|[1-9][0-9]+)$</field>
+    <description>[LAB] Accepted SSH login after failures</description>
+    <mitre><id>T1078</id></mitre>
+  </rule>
+  <rule id="110503" level="3">
+    <if_sid>110500</if_sid>
+    <field name="lab_action" type="pcre2">^opened$</field>
+    <field name="client" type="pcre2">^[0-9.]+$</field>
+    <description>[LAB] SSH session opened after authentication</description>
+    <mitre><id>T1021.004</id></mitre>
+  </rule>
+  <rule id="110504" level="7">
+    <if_sid>110500</if_sid>
+    <field name="lab_action" type="pcre2">^ticket$</field>
+    <field name="eid" type="pcre2">^4769$</field>
+    <field name="distinct60" type="pcre2">^3$</field>
+    <description>[LAB] Review service ticket diversity</description>
+    <mitre><id>T1558.003</id></mitre>
+  </rule>
+  <rule id="110505" level="8">
+    <if_sid>110500</if_sid>
+    <field name="lab_action" type="pcre2">^access$</field>
+    <field name="eid" type="pcre2">^10$</field>
+    <field name="target" type="pcre2">^lsass\.exe$</field>
+    <field name="created" type="pcre2">^yes$</field>
+    <description>[LAB] Review sensitive process access</description>
+    <mitre><id>T1003</id></mitre>
+  </rule>
+</group>

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+*.evtx
+*.pem
+*.key
+*.docx
+*.pdf
+output/
+private/
+node_modules/

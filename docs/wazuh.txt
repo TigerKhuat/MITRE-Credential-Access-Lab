@@ -1,0 +1,426 @@
+ Container mitre-credential-access-lab-manager-run-80ee0bf49728 Creating
+ Container mitre-credential-access-lab-manager-run-80ee0bf49728 Created
+Starting wazuh-logtest v4.14.2
+Type one log per line
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:00Z", "host": "ssh01", "pid": "500", "sample": "soc-v1", "seq": 1, "failures60": 1}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '1'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '500'
+	sample: 'soc-v1'
+	seq: '1'
+	utc: '2026-11-29T08:00:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:07Z", "host": "ssh01", "pid": "501", "sample": "soc-v1", "seq": 2, "failures60": 2}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '2'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '501'
+	sample: 'soc-v1'
+	seq: '2'
+	utc: '2026-11-29T08:00:07Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '2'
+
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:14Z", "host": "ssh01", "pid": "502", "sample": "soc-v1", "seq": 3, "failures60": 3}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '3'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '502'
+	sample: 'soc-v1'
+	seq: '3'
+	utc: '2026-11-29T08:00:14Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '3'
+	mail: 'False'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:21Z", "host": "ssh01", "pid": "503", "sample": "soc-v1", "seq": 4, "failures60": 4}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '4'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '503'
+	sample: 'soc-v1'
+	seq: '4'
+	utc: '2026-11-29T08:00:21Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '4'
+	mail: 'False'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:28Z", "host": "ssh01", "pid": "504", "sample": "soc-v1", "seq": 5, "failures60": 5}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '5'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '504'
+	sample: 'soc-v1'
+	seq: '5'
+	utc: '2026-11-29T08:00:28Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110501'
+	level: '7'
+	description: '[LAB] SSH failure threshold reached'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1110']'
+	mitre.tactic: '['Credential Access']'
+	mitre.technique: '['Brute Force']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "accepted", "method": "publickey", "account": "demo", "ip": "192.0.2.10", "utc": "2026-11-29T08:00:37Z", "host": "ssh01", "pid": "505", "sample": "soc-v1", "seq": 6, "failures60": 5}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	failures60: '5'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'accepted'
+	method: 'publickey'
+	pid: '505'
+	sample: 'soc-v1'
+	seq: '6'
+	utc: '2026-11-29T08:00:37Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110502'
+	level: '9'
+	description: '[LAB] Accepted SSH login after failures'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1078']'
+	mitre.tactic: '['Defense Evasion', 'Persistence', 'Privilege Escalation', 'Initial Access']'
+	mitre.technique: '['Valid Accounts']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "opened", "account": "demo", "utc": "2026-11-29T08:00:38Z", "host": "ssh01", "pid": "505", "sample": "soc-v1", "seq": 7, "client": "192.0.2.10"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+
+	account: 'demo'
+	client: '192.0.2.10'
+	host: 'ssh01'
+	lab_action: 'opened'
+	pid: '505'
+	sample: 'soc-v1'
+	seq: '7'
+	utc: '2026-11-29T08:00:38Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110503'
+	level: '3'
+	description: '[LAB] SSH session opened after authentication'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1021.004']'
+	mitre.tactic: '['Lateral Movement']'
+	mitre.technique: '['SSH']'
+**Alert to be generated.
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "closed", "account": "demo", "utc": "2026-11-29T08:00:55Z", "host": "ssh01", "pid": "505", "sample": "soc-v1", "seq": 8, "client": "192.0.2.10"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	client: '192.0.2.10'
+	host: 'ssh01'
+	lab_action: 'closed'
+	pid: '505'
+	sample: 'soc-v1'
+	seq: '8'
+	utc: '2026-11-29T08:00:55Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+
+	firedtimes: '5'
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"lab_action": "failed", "method": "password", "account": "visitor", "ip": "192.0.2.10", "utc": "2026-11-29T08:03:00Z", "host": "ssh01", "pid": "506", "sample": "soc-v1", "seq": 9, "failures60": 1}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'visitor'
+	failures60: '1'
+	host: 'ssh01'
+	ip: '192.0.2.10'
+	lab_action: 'failed'
+	method: 'password'
+	pid: '506'
+	sample: 'soc-v1'
+	seq: '9'
+	utc: '2026-11-29T08:03:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '6'
+
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:09:00Z", "host": "dc01", "eid": 4769, "account": "ops", "ip": "192.0.2.40", "service": "svc-web", "etype": "0x12", "status": "0x0", "lab_action": "ticket", "sample": "soc-v1", "seq": 10, "distinct60": 1}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'ops'
+	distinct60: '1'
+	eid: '4769'
+	etype: '0x12'
+	host: 'dc01'
+	ip: '192.0.2.40'
+	lab_action: 'ticket'
+	sample: 'soc-v1'
+	seq: '10'
+	service: 'svc-web'
+	status: '0x0'
+	utc: '2026-11-29T08:09:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '7'
+	mail: 'False'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:10:00Z", "host": "dc01", "eid": 4769, "account": "demo", "ip": "192.0.2.40", "service": "svc-web", "etype": "0x12", "status": "0x0", "lab_action": "ticket", "sample": "soc-v1", "seq": 11, "distinct60": 1}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	distinct60: '1'
+	eid: '4769'
+	etype: '0x12'
+	host: 'dc01'
+	ip: '192.0.2.40'
+	lab_action: 'ticket'
+	sample: 'soc-v1'
+	seq: '11'
+	service: 'svc-web'
+	status: '0x0'
+	utc: '2026-11-29T08:10:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+
+	groups: '['soc_replay']'
+	firedtimes: '8'
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:10:12Z", "host": "dc01", "eid": 4769, "account": "demo", "ip": "192.0.2.40", "service": "svc-sql", "etype": "0x12", "status": "0x0", "lab_action": "ticket", "sample": "soc-v1", "seq": 12, "distinct60": 2}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	distinct60: '2'
+	eid: '4769'
+	etype: '0x12'
+	host: 'dc01'
+	ip: '192.0.2.40'
+	lab_action: 'ticket'
+	sample: 'soc-v1'
+	seq: '12'
+	service: 'svc-sql'
+	status: '0x0'
+	utc: '2026-11-29T08:10:12Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '9'
+
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:10:24Z", "host": "dc01", "eid": 4769, "account": "demo", "ip": "192.0.2.40", "service": "svc-files", "etype": "0x17", "status": "0x0", "lab_action": "ticket", "sample": "soc-v1", "seq": 13, "distinct60": 3}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	account: 'demo'
+	distinct60: '3'
+	eid: '4769'
+	etype: '0x17'
+	host: 'dc01'
+	ip: '192.0.2.40'
+	lab_action: 'ticket'
+	sample: 'soc-v1'
+	seq: '13'
+	service: 'svc-files'
+	status: '0x0'
+	utc: '2026-11-29T08:10:24Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110504'
+	level: '7'
+	description: '[LAB] Review service ticket diversity'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1558.003']'
+	mitre.tactic: '['Credential Access']'
+
+	mitre.technique: '['Kerberoasting']'
+**Alert to be generated.
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:14:00Z", "host": "ws01", "eid": 10, "process": "inventory.exe", "target": "editor.exe", "guid": "demo-007", "lab_action": "access", "sample": "soc-v1", "seq": 14}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	eid: '10'
+	guid: 'demo-007'
+	host: 'ws01'
+	lab_action: 'access'
+	process: 'inventory.exe'
+	sample: 'soc-v1'
+	seq: '14'
+	target: 'editor.exe'
+	utc: '2026-11-29T08:14:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '10'
+
+	mail: 'False'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:15:00Z", "host": "ws01", "eid": 1, "process": "lab-reader.exe", "guid": "demo-008", "lab_action": "create", "sample": "soc-v1", "seq": 15}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	eid: '1'
+	guid: 'demo-008'
+	host: 'ws01'
+	lab_action: 'create'
+	process: 'lab-reader.exe'
+	sample: 'soc-v1'
+	seq: '15'
+	utc: '2026-11-29T08:15:00Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110500'
+	level: '0'
+	description: 'Synthetic lab input'
+	groups: '['soc_replay']'
+	firedtimes: '11'
+	mail: 'False'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"utc": "2026-11-29T08:15:02Z", "host": "ws01", "eid": 10, "process": "lab-reader.exe", "target": "lsass.exe", "guid": "demo-008", "lab_action": "access", "sample": "soc-v1", "seq": 16, "created": "yes"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	created: 'yes'
+	eid: '10'
+	guid: 'demo-008'
+	host: 'ws01'
+	lab_action: 'access'
+	process: 'lab-reader.exe'
+	sample: 'soc-v1'
+	seq: '16'
+	target: 'lsass.exe'
+	utc: '2026-11-29T08:15:02Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110505'
+	level: '8'
+	description: '[LAB] Review sensitive process access'
+	groups: '['soc_replay']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1003']'
+
+	mitre.tactic: '['Credential Access']'
+	mitre.technique: '['OS Credential Dumping']'
+**Alert to be generated.
